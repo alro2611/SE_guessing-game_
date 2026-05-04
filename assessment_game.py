@@ -80,3 +80,24 @@ print("Correct positions:", " ".join(positions))
 # 3 new words
 words = ["drive", "class", "brain"]
 used_words = []
+
+#option 1: exit the game
+while len(used_words) < 3:
+    word = input("Please enter a 5-letter word, or type 'exit': ")
+
+    if word == "exit":
+        print("Game ended.")
+        break
+
+    if len(word) != 5:
+        print("Please enter a 5-letter word.")
+        continue
+
+    if word in used_words:
+        print("Hey! You already used that word. Try a different one.")
+        continue
+
+    used_words.append(word)
+
+    print("Starting game with word:", word)
+    
