@@ -101,3 +101,16 @@ while len(used_words) < 3:
 
     print("Starting game with word:", word)
     
+    #asking the user if they want to play again
+    play = input("Do you want to play again? yes/no: ")
+
+    if play == "exit" or play == "no":
+        print("Thanks for playing!")
+        break
+    elif play == "yes":
+        print("Yay! New round!")
+    else:
+        print("Okay, thanks for playing!")
+        break
+else:
+    print("You played 3 games with different words!")
