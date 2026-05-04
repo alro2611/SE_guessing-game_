@@ -31,3 +31,47 @@ else:
 
 word = "drive"
 attempts = 6
+
+#task 2: 
+#implementing 2 hints
+
+#task 2: implementing 2 hints
+
+word = "drive"
+attempts -= 1
+print("Attempts left:", attempts)
+
+#first hint
+word = "drive"
+guess = input("Please enter a 5-letter word: ")
+
+if len(guess) == 5:
+    guess = guess.lower()
+
+
+#second hint
+
+#fiding the position
+
+    letters = []
+    positions = []
+
+#comparing the position
+    for i in range(5):
+        if guess[i] in word:
+            letters.append(guess[i])
+
+#display the the numbers of the positions
+        if guess[i] == word[i]:
+            positions.append(str(i + 1))
+
+#no matching letters/no correct positions
+
+    if not letters:
+        letters = ["none"]
+
+    if not positions:
+        positions = ["none"]
+
+print("Letters in the word:", " ".join(letters))
+print("Correct positions:", " ".join(positions))
