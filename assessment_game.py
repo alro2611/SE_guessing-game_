@@ -73,5 +73,5 @@ if len(guess) == 5:
     if not positions:
         positions = ["none"]
 
-print("Letters in the word:", " ".join(letters))
-print("Correct positions:", " ".join(positions))
+print("Letters in the word:", " ".join[letters])
+print("Correct positions:", " ".join[positions])
